@@ -17,7 +17,7 @@ export default function Features() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-3 px-16 py-20 gap-x-10">
+            <div className="grid grid-cols-1 md:grid-cols-3 px-4 md:px-16 py-20 gap-x-10 gap-y-10">
                 <div className="text-center border border-[#1b3b5ab3] flex flex-col items-center justify-center rounded-2xl py-10">
                     <img src={HeadPhoneImg} className="text-center" />
                     <h1 className="mt-8 text-2xl font-semibold font-manrope bg-linear-to-l from-slate-600 via-slate-400 to-white text-transparent bg-clip-text">
