@@ -2,7 +2,7 @@ import Logo from "./Logo";
 
 export default function Footer() {
     return (
-        <footer className="px-16 py-10 grid grid-cols-2 font-manrope relative overflow-hidden">
+        <footer className="px-4 md:px-16 py-10 grid grid-cols-2 font-manrope relative overflow-hidden">
 
             <div className="flex flex-col justify-between">
                 <Logo />
